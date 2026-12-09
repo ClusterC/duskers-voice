@@ -1,0 +1,14 @@
+# speech models (large, re-downloadable; see README)
+models/
+*.tar.bz2
+*.pt
+
+# python
+__pycache__/
+*.pyc
+
+# generated at runtime
+voice_log.txt
+quiz_results.txt
+quiz_recordings/
+nl_cache.json

@@ -1,0 +1,24 @@
+{
+  "_note": "Key = what you say (matched exactly after lowercasing). Value = exact text typed into Duskers. Add your own.",
+
+  "เริ่ม": "begin",
+  "เริ่มภารกิจ": "begin",
+  "ยิงทุกตัว": "turret all on",
+  "ปิดประตูทั้งหมด": "close all",
+  "เปิดประตูทั้งหมด": "open all",
+  "ปิดทุกประตู": "close all",
+  "เปิดทุกประตู": "open all",
+  "เก็บของทั้งหมด": "gather all",
+  "กลับบ้าน": "navigate all r1",
+  "ถอยกลับ": "home",
+  "หนี": "nope",
+  "ปิดเกม": "exit",
+
+  "close all": "close all",
+  "open all": "open all",
+  "gather all": "gather all",
+  "all home": "navigate all r1",
+  "arm drone one": "shield 1 on; turret 1 on",
+  "fetch room one": "navigate 3 r1; tow 3; navigate 3 r1; tow 3",
+  "loot room": "navigate 1 r2; scan 1; gather all 1"
+}

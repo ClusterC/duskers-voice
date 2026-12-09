@@ -1,0 +1,17 @@
+[
+  {"say": "เปิดประตูหนึ่ง", "want": "open d1"},
+  {"say": "เปิดประตูห้า", "want": "open d5"},
+  {"say": "เปิดประตูสิบสอง", "want": "open d12"},
+  {"say": "ปิดประตูสาม", "want": "close d3"},
+  {"say": "เปิดประตูทั้งหมด", "want": "open all"},
+  {"say": "ปิดประตูทั้งหมด", "want": "close all"},
+  {"say": "สถานะ", "want": "status"},
+  {"say": "เวลา", "want": "time"},
+  {"say": "เก็บของทั้งหมด", "want": "gather all"},
+  {"say": "สแกนห้องเจ็ด", "want": "scan r7"},
+  {"say": "ไปห้องสิบสอง", "want": "navigate r12"},
+  {"say": "โดรนหนึ่งไปห้องสิบสอง", "want": "navigate 1 r12"},
+  {"say": "ช่วยด้วย", "want": "help"},
+  {"say": "เคลียร์หน้าจอ", "want": "clear"},
+  {"say": "ไปห้องหนึ่ง", "want": "navigate r1"}
+]

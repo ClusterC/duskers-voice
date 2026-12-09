@@ -1,0 +1,432 @@
+[
+  {
+    "name": "help",
+    "description": "opens the salvage operations manual, or gives help for specific commands",
+    "example": "help [command, all]"
+  },
+  {
+    "name": "clear",
+    "description": "clears console window",
+    "example": ""
+  },
+  {
+    "name": "open/close all",
+    "description": "opens/closes all powered doors",
+    "example": "open all"
+  },
+  {
+    "name": "open/close r[x]",
+    "description": "opens/closes all powered doors connected to the specified room(s)",
+    "example": "open r4"
+  },
+  {
+    "name": "alias",
+    "description": "edit alias commands",
+    "example": "alias"
+  },
+  {
+    "name": "a",
+    "description": "toggles specified airlock(s)",
+    "example": "a1 a2"
+  },
+  {
+    "name": "open",
+    "description": "opens specified door(s)",
+    "example": "open d1 d2"
+  },
+  {
+    "name": "close",
+    "description": "closes specified door(s)",
+    "example": "close d1 d2"
+  },
+  {
+    "name": "info",
+    "description": "list information about items in a drone's current room",
+    "example": "info 3"
+  },
+  {
+    "name": "status",
+    "description": "retrieve status of the current derelict ship",
+    "example": "status"
+  },
+  {
+    "name": "flag",
+    "description": "add/remove flag on room",
+    "example": "flag r2"
+  },
+  {
+    "name": "time",
+    "description": "display time in mission",
+    "example": "time"
+  },
+  {
+    "name": "degauss",
+    "description": "degausses the current Drone's video feed",
+    "example": "status"
+  },
+  {
+    "name": "toggle",
+    "description": "toggles specified door(s)",
+    "example": "toggle d1 d2"
+  },
+  {
+    "name": "areasensorall",
+    "description": "turns on area sensors in every room",
+    "example": ""
+  },
+  {
+    "name": "openall",
+    "description": "opens all doors, regardless of power",
+    "example": ""
+  },
+  {
+    "name": "closeall",
+    "description": "closes all doors, regardless of power",
+    "example": ""
+  },
+  {
+    "name": "powerall",
+    "description": "powers entire dungeon",
+    "example": ""
+  },
+  {
+    "name": "scanall",
+    "description": "scans entire dungeon",
+    "example": ""
+  },
+  {
+    "name": "pa",
+    "description": "powers entire dungeon",
+    "example": ""
+  },
+  {
+    "name": "sa",
+    "description": "scans entire dungeon",
+    "example": ""
+  },
+  {
+    "name": "nr",
+    "description": "refreshed the navigation points",
+    "example": ""
+  },
+  {
+    "name": "tree",
+    "description": "write command tree to console",
+    "example": ""
+  },
+  {
+    "name": "reloadalias",
+    "description": "reload alias file",
+    "example": ""
+  },
+  {
+    "name": "wtf",
+    "description": "powers entire dungeon and turns on cheat mode",
+    "example": ""
+  },
+  {
+    "name": "breakrooms",
+    "description": "break everything. in every rooms.",
+    "example": ""
+  },
+  {
+    "name": "listall",
+    "description": "lists all drone upgrades, regardless if drone is.",
+    "example": ""
+  },
+  {
+    "name": "radiate",
+    "description": "radiate the specified room",
+    "example": ""
+  },
+  {
+    "name": "killdoor",
+    "description": "kill a door with damager (like being chewed)",
+    "example": ""
+  },
+  {
+    "name": "exit",
+    "description": "Ends mission, returns all drones in docking bay to home ship",
+    "example": "exit"
+  },
+  {
+    "name": "restart_same",
+    "description": "restarts the game with the same upgrades",
+    "example": ""
+  },
+  {
+    "name": "dbf",
+    "description": "spawns in random room, unless room specified",
+    "example": ""
+  },
+  {
+    "name": "brute",
+    "description": "spawns in random room, unless room specified",
+    "example": ""
+  },
+  {
+    "name": "swarm",
+    "description": "spawns in random room, unless room specified",
+    "example": ""
+  },
+  {
+    "name": "bot",
+    "description": "spawns in random room, unless room specified",
+    "example": ""
+  },
+  {
+    "name": "slime",
+    "description": "spawns in random room, unless room specified",
+    "example": ""
+  },
+  {
+    "name": "static",
+    "description": "deguasses",
+    "example": "status"
+  },
+  {
+    "name": "run",
+    "description": "#############",
+    "example": "##############"
+  },
+  {
+    "name": "commandeer",
+    "description": "commandeer the current derelict ship",
+    "example": "commandeer"
+  },
+  {
+    "name": "shipscan",
+    "description": "scans specified room for items of interest, default: scans all powered rooms",
+    "example": "shipscan [r1]"
+  },
+  {
+    "name": "defense",
+    "description": "activates all ships defenses",
+    "example": ""
+  },
+  {
+    "name": "survey",
+    "description": "surveys the ship",
+    "example": "survey"
+  },
+  {
+    "name": "show",
+    "description": "shows <i>things</i>",
+    "example": "show"
+  },
+  {
+    "name": "hide",
+    "description": "hides <i>things</i>",
+    "example": "hide"
+  },
+  {
+    "name": "navigate",
+    "description": "auto-navigates drone(s) to a room",
+    "example": "navigate 1 r12"
+  },
+  {
+    "name": "d",
+    "description": "toggles specified door(s)",
+    "example": "d1 d2 d3"
+  },
+  {
+    "name": "destruct",
+    "description": "self destructs the drone with an optional delay",
+    "example": "destruct [t(1-60 seconds, 3 = default)]"
+  },
+  {
+    "name": "loot",
+    "description": "loot or swap upgrade with dead drone",
+    "example": "loot [target item] ([source item]) ([target drone])"
+  },
+  {
+    "name": "swap",
+    "description": "swap upgrades with another drone",
+    "example": "swap [source item] [target item] ([target drone])"
+  },
+  {
+    "name": "list",
+    "description": "list installed upgrades of other drones",
+    "example": "list"
+  },
+  {
+    "name": "discard",
+    "description": "discard upgrade item",
+    "example": "discard [item]"
+  },
+  {
+    "name": "drop",
+    "description": "drop item",
+    "example": "discard [item]"
+  },
+  {
+    "name": "pickup",
+    "description": "pickup previously dropped item",
+    "example": "pickup"
+  },
+  {
+    "name": "die",
+    "description": "drone dies",
+    "example": "die"
+  },
+  {
+    "name": "breakall",
+    "description": "breaks all upgrades on the drone",
+    "example": "breakall"
+  },
+  {
+    "name": "damage",
+    "description": "does 50 damage to the drone",
+    "example": "damage"
+  },
+  {
+    "name": "speedboost",
+    "description": "increases speed of drone",
+    "example": ""
+  },
+  {
+    "name": "dock",
+    "description": "re-docks boarding vessel at specificed airlock",
+    "example": "dock d12"
+  },
+  {
+    "name": "motion",
+    "description": "detects movement in adjacent rooms (drone must be stationary)",
+    "example": "motion"
+  },
+  {
+    "name": "turret",
+    "description": "arms or disarms drone turret.",
+    "example": "turret"
+  },
+  {
+    "name": "stealth",
+    "description": "toggles stealth field",
+    "example": "stealth"
+  },
+  {
+    "name": "gather",
+    "description": "gathers scrap, also lists current cargo",
+    "example": "gather [list]"
+  },
+  {
+    "name": "generator",
+    "description": "powers any nearby power inlet",
+    "example": "generator"
+  },
+  {
+    "name": "interface",
+    "description": "interface with nearby powered terminal",
+    "example": "interface"
+  },
+  {
+    "name": "lure",
+    "description": "drops a lure which attracts nearby organic threats",
+    "example": "lure"
+  },
+  {
+    "name": "probe",
+    "description": "drops a probe which will explore rooms",
+    "example": "probe"
+  },
+  {
+    "name": "mine",
+    "description": "drops proximity mine",
+    "example": "mine"
+  },
+  {
+    "name": "repair",
+    "description": "repair nearby broken items",
+    "example": "repair [all, name]"
+  },
+  {
+    "name": "scan",
+    "description": "scans the current room for undetected items",
+    "example": "scan"
+  },
+  {
+    "name": "sensor",
+    "description": "drops a sensor which continually scans a room for threats",
+    "example": "sensor"
+  },
+  {
+    "name": "shield",
+    "description": "activates/deactivates shield",
+    "example": "shield"
+  },
+  {
+    "name": "breakshield",
+    "description": "Acts as if shield broken by attack",
+    "example": "breakshield"
+  },
+  {
+    "name": "stun",
+    "description": "drops proximity stun mine",
+    "example": "stun"
+  },
+  {
+    "name": "teleport",
+    "description": "teleports drone to specified room",
+    "example": "teleport r3"
+  },
+  {
+    "name": "trap",
+    "description": "drops a remotely detonated explosive trap",
+    "example": "trap [boom]"
+  },
+  {
+    "name": "sonic",
+    "description": "activate a sonic pulse that repels organic threats",
+    "example": "sonic"
+  },
+  {
+    "name": "tow",
+    "description": "attach object for towing by this drone",
+    "example": "tow"
+  },
+  {
+    "name": "pry",
+    "description": "pry open unpowered doors",
+    "example": "pry d23"
+  },
+  {
+    "name": "transport",
+    "description": "transports drone(s) to and from Outposts/Derelicts",
+    "example": "transport 1 2 r3"
+  },
+  {
+    "name": "reroute",
+    "description": "re-routes which rooms get powered by a power inlet",
+    "example": "reroute r2 r4 r6 r7"
+  },
+  {
+    "name": "power",
+    "description": "remotely powers a power inlet",
+    "example": "power r2"
+  },
+  {
+    "name": "remote",
+    "description": "remotely powers a power inlet",
+    "example": "remote r2"
+  },
+  {
+    "name": "cannon",
+    "description": "Ship Cannon which can target a room",
+    "example": "cannon r4"
+  },
+  {
+    "name": "decontaminate",
+    "description": "decontaminates radiation from a room",
+    "example": "decontaminate r4"
+  },
+  {
+    "name": "overload",
+    "description": "overloads electronic equipment",
+    "example": "overload r4"
+  },
+  {
+    "name": "solder",
+    "description": "solders door shut",
+    "example": "solder d5"
+  }
+]
