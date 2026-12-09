@@ -1,6 +1,12 @@
 # Duskers voice commands
 
-พูดคำสั่งแล้วให้โปรแกรมพิมพ์คำสั่งนั้นเข้าไปในคอนโซลของ Duskers
+Voice control for the game **Duskers** on Windows: speak a command into your microphone and the program types it into the game console for you. It runs fully offline on CPU with a Thai speech model (sherpa-onnx), no cloud service and no Whisper.
+
+พูดคำสั่งภาษาไทยหรืออังกฤษใส่ไมค์ แล้วโปรแกรมจะพิมพ์คำสั่งนั้นเข้าไปในคอนโซลเกม Duskers ให้อัตโนมัติ ทำงานแบบออฟไลน์ทั้งหมดบนเครื่อง ใช้โมเดลเสียงภาษาไทยของ sherpa-onnx ไม่ต้องต่อเน็ต
+
+## ติดตั้ง
+
+	pip install -r requirements.txt
 
 ## วิธีใช้
 
